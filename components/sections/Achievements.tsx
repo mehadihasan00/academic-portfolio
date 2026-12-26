@@ -16,7 +16,7 @@ import { achievements } from "@/data/profile.data";
 
 export default function Achievements() {
   return (
-    <section className="section section-soft">
+    <section className="section">
       <div className="container-x">
         <SectionHeader
           eyebrow="Achievements"

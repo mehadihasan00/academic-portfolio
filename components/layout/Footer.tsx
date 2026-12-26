@@ -42,6 +42,7 @@ const navLinks = [
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
+  { label: "Research", href: "#research" },
   { label: "Hobbies", href: "#hobbies" },
   { label: "Rabbit Holes", href: "#rabbit-holes" },
   { label: "Contact", href: "#contact" },

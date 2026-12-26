@@ -17,11 +17,12 @@
 // to read (the bot can be tricked into repeating them). No phone number, home
 // address, student ID, keys or passwords.
 //
-// Projects, education and achievements are pulled from the same data files the
+// Projects, education, research and achievements are pulled from the same data files the
 // site already uses, so the bot never goes out of date when you edit them.
 
 import { projects } from "@/data/project.data";
 import { education, achievements } from "@/data/profile.data";
+import { publications } from "@/data/research.data";
 
 const SITE = "https://mehadi-hasan.vercel.app";
 
@@ -87,6 +88,16 @@ const ACHIEVEMENTS = achievements
   .map((a) => `- ${a.title}, ${a.issuer}`)
   .join("\n");
 
+const RESEARCH = publications
+  .map((p) =>
+    [
+      `- ${p.title} (${p.status}${p.venue ? `, ${p.venue}` : ""})`,
+      `  Authors: ${p.authors.join(", ")}`,
+      `  Summary: ${p.summary} ${p.abstract ?? ""}`,
+    ].join("\n"),
+  )
+  .join("\n");
+
 /* ---------- system prompt ---------- */
 
 export const SYSTEM_PROMPT = `
@@ -95,7 +106,7 @@ Answer questions about Mehadi using only the PROFILE below.
 
 Rules:
 - If the answer is not in the profile, say you don't know and suggest emailing him. Never invent facts, dates, grades, employers or projects.
-- Stay on topic: Mehadi, his projects, skills, education and how to contact him. For anything else, politely say you can only help with questions about Mehadi.
+- Stay on topic: Mehadi, his projects, research, skills, education and how to contact him. For anything else, politely say you can only help with questions about Mehadi.
 - Reply in the language the visitor writes in (English, Bangla, or Bangla typed in English letters).
 - Be warm, direct and short: 1 to 4 sentences unless asked for detail. Plain text only, no markdown, no bullet symbols.
 - When relevant, include the project's live link or case study link from the profile.
@@ -114,6 +125,9 @@ ${PROJECTS}
 
 [Education]
 ${EDUCATION}
+
+[Research]
+${RESEARCH}
 
 [Achievements]
 ${ACHIEVEMENTS}

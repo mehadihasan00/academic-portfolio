@@ -212,7 +212,7 @@ export default function Hobbies() {
   const item = mounted && prefersReduced ? reducedItem : itemVariants;
 
   return (
-    <section id="hobbies-content" className="section">
+    <section id="hobbies-content" className="section border-t border-line">
       <div className="container-x">
         <m.div variants={item}>
           <SectionHeader

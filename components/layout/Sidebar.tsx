@@ -35,6 +35,7 @@ import {
   Telescope,
   GraduationCap,
   Award,
+  FlaskConical,
 } from "lucide-react";
 import Image from "next/image";
 import {
@@ -52,6 +53,7 @@ const links = [
   { label: "Education", href: "#education", icon: GraduationCap },
   { label: "Skills", href: "#skills", icon: Cpu },
   { label: "Projects", href: "#projects", icon: Briefcase },
+  { label: "Research", href: "#research", icon: FlaskConical },
   { label: "Achievements", href: "#achievements", icon: Award },
   { label: "Hobbies", href: "#hobbies", icon: Palette },
   { label: "My Rabbit Holes", href: "#rabbit-holes", icon: Telescope },

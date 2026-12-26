@@ -23,6 +23,7 @@ import SectionWrapper from "@/ui/SectionWrapper";
 import RabbitHoles from "@/components/sections/RabbitHoles";
 import Education from "@/components/sections/Education";
 import Achievements from "@/components/sections/Achievements";
+import Research from "@/components/sections/Research";
 import { projects } from "@/data/project.data";
 import { PROJECTS } from "@/data/project.data.viz";
 import { getShots } from "@/utils/shots";
@@ -93,6 +94,10 @@ export default function Home() {
 
       <SectionWrapper id="projects">
         <Projects shots={shots} />
+      </SectionWrapper>
+
+      <SectionWrapper id="research">
+        <Research />
       </SectionWrapper>
 
       <SectionWrapper id="achievements">
