@@ -63,7 +63,7 @@ export const publications: PublicationItem[] = [
       "NISQA",
       "Out-of-distribution generalization",
     ],
-    github: "https://github.com/MehadiWritesCode",
+    github: "https://github.com/mehadihasan00",
     pdf: "/papers/Bangla_Dialect_NISQA_Score_Prediction.pdf",
     // links: [{ label: "DOI", href: "https://doi.org/..." }],
   },

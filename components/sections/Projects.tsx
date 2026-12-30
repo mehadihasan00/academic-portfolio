@@ -229,7 +229,7 @@ export default function Projects({
           description="Not a lot — but every line is something I actually cared about building."
           action={
             <Link
-              href="https://github.com/MehadiWritesCode"
+              href="https://github.com/mehadihasan00"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-ghost hidden md:inline-flex flex-shrink-0 !px-5 !py-2.5"

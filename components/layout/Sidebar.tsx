@@ -87,7 +87,7 @@ function XIcon({ size = 18 }: { size?: number }) {
 const socials = [
   {
     icon: GithubIcon,
-    href: "https://github.com/MehadiWritesCode",
+    href: "https://github.com/mehadihasan00",
     label: "GitHub",
   },
   {

@@ -185,7 +185,7 @@ If a project's GitHub repository is private, add `private: true` to its entry:
 ```ts
 {
   title: "My Project",
-  github: "https://github.com/MehadiWritesCode/my-project",
+  github: "https://github.com/mehadihasan00/my-project",
   private: true, // GitHub button now opens the "private repo, contact me" modal
   // ...
 }
@@ -217,6 +217,6 @@ The code is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.
 
 <div align="center">
 
-Made with ❤️ by [Mehadi Hasan](https://github.com/MehadiWritesCode) · Dhaka, Bangladesh 🇧🇩
+Made with ❤️ by [Mehadi Hasan](https://github.com/mehadihasan00) · Dhaka, Bangladesh 🇧🇩
 
 </div>

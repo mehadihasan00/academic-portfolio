@@ -52,7 +52,7 @@ AI & ML: Machine Learning, NLP, Computer Vision, PyTorch, Hugging Face
 
 const CONTACT = `
 Email: ${CONTACT_EMAIL}
-GitHub: https://github.com/MehadiWritesCode
+GitHub: https://github.com/mehadihasan00
 LinkedIn: https://www.linkedin.com/in/mehadi-hasan-4476b1392/
 Portfolio: ${SITE}
 CV: ${SITE}/resume.pdf (also a "Download CV" button on the home page)

@@ -64,7 +64,7 @@ export default function Home() {
     award: ["Vice Chancellor's Award", "Dean's Award"],
 
     sameAs: [
-      "https://github.com/MehadiWritesCode",
+      "https://github.com/mehadihasan00",
       "https://www.linkedin.com/in/mehadi-hasan-4476b1392/",
       "https://x.com/Mehadi_Hasan68",
     ],

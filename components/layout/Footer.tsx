@@ -51,7 +51,7 @@ const navLinks = [
 const socials = [
   {
     icon: GithubIcon,
-    href: "https://github.com/MehadiWritesCode",
+    href: "https://github.com/mehadihasan00",
     label: "GitHub",
   },
   {
@@ -65,7 +65,7 @@ const socials = [
 const linkClass =
   "inline-flex items-center gap-2 text-[14px] text-muted hover:text-ink transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ink/40";
 
-const SOURCE_URL = "https://github.com/MehadiWritesCode/mehadi.hasan.cse";
+const SOURCE_URL = "https://github.com/mehadihasan00/mehadi.hasan.cse";
 
 export default function Footer() {
   const year = new Date().getFullYear();

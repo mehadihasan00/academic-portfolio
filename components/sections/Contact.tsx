@@ -45,8 +45,8 @@ const socials = [
   {
     icon: GithubIcon,
     label: "GitHub",
-    handle: "@MehadiWritesCode",
-    href: "https://github.com/MehadiWritesCode",
+    handle: "@mehadihasan00",
+    href: "https://github.com/mehadihasan00",
   },
   {
     icon: LinkedinIcon,
