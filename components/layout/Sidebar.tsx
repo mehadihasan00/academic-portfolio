@@ -24,8 +24,8 @@
 import { useState, useEffect, useSyncExternalStore } from "react";
 import Link from "next/link";
 import {
-  Menu,
   X,
+  Equal,
   Home,
   Briefcase,
   User,
@@ -339,14 +339,13 @@ export default function Sidebar() {
             </span>
           </Link>
           <div className="flex items-center gap-3 flex-shrink-0 ml-3">
-            <ThemeToggle />
             <m.button
               type="button"
               onClick={() => setOpen(!open)}
               aria-label={open ? "Close menu" : "Open menu"}
               aria-expanded={open}
               whileTap={shouldReduceMotion ? {} : { scale: 0.92 }}
-              className={`w-9 h-9 flex-shrink-0 ${socialBtn}`}
+              className={`grid place-items-center w-9 h-9 flex-shrink-0 rounded-md text-ink ${focusRing}`}
             >
               <AnimatePresence mode="wait" initial={false}>
                 <m.span
@@ -359,7 +358,7 @@ export default function Sidebar() {
                   {open ? (
                     <X size={17} strokeWidth={2} />
                   ) : (
-                    <Menu size={17} strokeWidth={2} />
+                    <Equal size={26} strokeWidth={2.25} />
                   )}
                 </m.span>
               </AnimatePresence>
@@ -404,7 +403,7 @@ export default function Sidebar() {
                   type="button"
                   onClick={() => setOpen(false)}
                   aria-label="Close menu"
-                  className={`w-9 h-9 ${socialBtn}`}
+                  className={`grid place-items-center w-9 h-9 rounded-md text-ink ${focusRing}`}
                 >
                   <X size={17} strokeWidth={2} />
                 </button>
