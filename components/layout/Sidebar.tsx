@@ -25,7 +25,6 @@ import { useState, useEffect, useSyncExternalStore } from "react";
 import Link from "next/link";
 import {
   X,
-  Equal,
   Home,
   Briefcase,
   User,
@@ -46,6 +45,22 @@ import {
   type Variants,
 } from "framer-motion";
 import ThemeToggle from "./ThemeToggle";
+
+// Drawn 1:1 on whole pixels so both lines stay crisp.
+function MenuIcon() {
+  return (
+    <svg
+      width="28"
+      height="28"
+      viewBox="0 0 28 28"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <rect y="8" width="28" height="2" />
+      <rect x="9" y="18" width="19" height="2" />
+    </svg>
+  );
+}
 
 const links = [
   { label: "Home", href: "#home", icon: Home },
@@ -345,7 +360,7 @@ export default function Sidebar() {
               aria-label={open ? "Close menu" : "Open menu"}
               aria-expanded={open}
               whileTap={shouldReduceMotion ? {} : { scale: 0.92 }}
-              className={`grid place-items-center w-9 h-9 flex-shrink-0 rounded-md text-ink ${focusRing}`}
+              className={`grid place-items-center w-12 h-12 -my-1.5 -mr-2.5 flex-shrink-0 rounded-md text-ink ${focusRing}`}
             >
               <AnimatePresence mode="wait" initial={false}>
                 <m.span
@@ -355,11 +370,7 @@ export default function Sidebar() {
                   exit={{ opacity: 0, rotate: 45 }}
                   transition={{ duration: 0.15 }}
                 >
-                  {open ? (
-                    <X size={17} strokeWidth={2} />
-                  ) : (
-                    <Equal size={26} strokeWidth={2.25} />
-                  )}
+                  {open ? <X size={24} strokeWidth={2} /> : <MenuIcon />}
                 </m.span>
               </AnimatePresence>
             </m.button>
@@ -403,9 +414,9 @@ export default function Sidebar() {
                   type="button"
                   onClick={() => setOpen(false)}
                   aria-label="Close menu"
-                  className={`grid place-items-center w-9 h-9 rounded-md text-ink ${focusRing}`}
+                  className={`grid place-items-center w-12 h-12 -my-1.5 -mr-2.5 rounded-md text-ink ${focusRing}`}
                 >
-                  <X size={17} strokeWidth={2} />
+                  <X size={24} strokeWidth={2} />
                 </button>
               </div>
             </div>
